@@ -15,6 +15,7 @@ const links = [
 ];
 
 const NAME = 'Binal Chavda';
+const DEVELOPER_URL = 'https://abby2.github.io/Portfolio/';
 
 export const Footer: React.FC = () => (
   <footer className="relative z-10 bg-umber text-cream overflow-hidden">
@@ -72,6 +73,18 @@ export const Footer: React.FC = () => (
 
       <div className="flex flex-col sm:flex-row items-center justify-between gap-4 pt-8 mt-8 border-t border-cream/15 text-sm text-cream/70">
         <span>&copy; {new Date().getFullYear()} Binal Chavda. All rights reserved.</span>
+        <span>
+          Website by{' '}
+          <a
+            href={DEVELOPER_URL}
+            target="_blank"
+            rel="noreferrer"
+            className="group relative text-cream/90 hover:text-cream no-underline"
+          >
+            Amit Tiwari
+            <span className="absolute left-0 -bottom-0.5 h-px w-full bg-sun origin-left scale-x-0 group-hover:scale-x-100 transition-transform duration-500" />
+          </a>
+        </span>
         <Magnetic>
           <a href="#" className="flex items-center gap-2 text-cream/80 hover:text-cream no-underline py-2 px-1 group">
             <ArrowUp className="w-4 h-4 transition-transform duration-500 group-hover:-translate-y-1" />
