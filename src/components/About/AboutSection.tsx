@@ -22,10 +22,10 @@ export const AboutSection: React.FC = () => {
           <ClipReveal className="relative aspect-[4/5] overflow-hidden arch">
             <motion.img
               style={{ y: photoY, scale: 1.2 }}
-              src="/images/binal-personal.webp"
-              alt="Binal Chavda holding a seated backbend on a cork mat"
+              src="/images/binal-meditation.webp"
+              alt="Binal Chavda meditating cross-legged under a palm tree"
               loading="lazy"
-              className="w-full h-full object-cover object-[60%_50%]"
+              className="w-full h-full object-cover object-[50%_70%]"
             />
           </ClipReveal>
 

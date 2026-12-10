@@ -29,7 +29,7 @@ const instructors: YogaInstructor[] = [
     id: 'ins_personal', name: 'Personal Training (1-on-1)', specialty: 'Personal Yoga Trainer',
     bio: 'Bespoke custom-sequenced yoga alignment and posture therapy.',
     longBio: 'Binal Chavda holds a Master in Yoga (M.Y.A.Sc) and is a certified Professional & Personal Yoga Trainer. In her Personal Alignment Programs, Binal provides bespoke posture correction, private therapeutic Hatha instructions, and custom prana regulation.',
-    image: '/images/binal-personal.webp',
+    image: '/images/binal-reverse-warrior.webp',
     certifications: ['M.Y.A.Sc (Master in Yoga)', 'Certified Professional & Personal Yoga Trainer', 'Holistic Life Coach'],
     styles: ['Hatha Alignment', 'Therapeutic Yoga', 'Postural Adjustment', 'Pranayama'],
     soundTheme: 'deep_peace', experienceYears: 8
@@ -38,7 +38,7 @@ const instructors: YogaInstructor[] = [
     id: 'ins_offline', name: 'Gandhinagar Studio Practice', specialty: 'Offline Studio Master',
     bio: 'Classical offline group classes and hands-on workshops.',
     longBio: 'Binal Chavda leads classical face-to-face masterclasses in Gandhinagar, bringing physical presence and collective energy together. Her offline studio classes emphasize traditional Hatha foundations, deep bandhas, and core prana control.',
-    image: '/images/binal-studio.webp',
+    image: '/images/binal-warrior.webp',
     certifications: ['M.Y.A.Sc (Master in Yoga)', 'Experienced Studio Lead & Academic Lecturer', 'Traditional Hatha & Yoga Sutra Expert'],
     styles: ['Ashtanga Vinyasa', 'Somatic Alignment', 'Traditional Hatha', 'Pranayama Sutras'],
     soundTheme: 'cosmic_dawn', experienceYears: 8
@@ -47,7 +47,7 @@ const instructors: YogaInstructor[] = [
     id: 'ins_online', name: 'Global Virtual Sanctuary', specialty: 'Online Classes & Flows',
     bio: 'Interactive high-definition digital streams for students worldwide.',
     longBio: 'Through her Global Online Sanctuary, Binal Chavda brings high-definition live streams and guided breathwork courses directly to students worldwide. This virtual space provides deep vagus nerve down-regulation, gentle restorative Yin holds.',
-    image: '/images/binal-online.webp',
+    image: '/images/binal-cobra.webp',
     certifications: ['M.Y.A.Sc (Master in Yoga)', 'Online Virtual Streaming Wellness Specialist', 'Advanced Breathwork & Coherence Facilitator'],
     styles: ['Vinyasa Flow', 'Yin Restoration', 'Coherent Breathing', 'Yoga Nidra'],
     soundTheme: 'ethereal_flow', experienceYears: 8
@@ -185,7 +185,7 @@ export default function App() {
                     transition={{ duration: 1.4, ease: EASE_OUT }}
                     src={selectedInstructor.image}
                     alt=""
-                    className="absolute inset-0 w-full h-full object-cover object-[55%_50%]"
+                    className="absolute inset-0 w-full h-full object-cover object-[50%_60%]"
                   />
                 </div>
 

@@ -13,6 +13,7 @@ interface HeroSectionProps {
 }
 
 const BREATH_WORDS = ['Inhale.', 'Exhale.', 'Begin.'];
+const ARCH_ZOOM = 1.5;
 
 export const HeroSection: React.FC<HeroSectionProps> = ({ ready, triggerHaptic }) => {
   const sectionRef = useRef<HTMLElement>(null);
@@ -67,6 +68,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ ready, triggerHaptic }
           .to('.hero-sun', { y: -220, opacity: 0, duration: 0.3 }, 0)
           .to('.hero-badge', { opacity: 0, scale: 0.6, duration: 0.12 }, 0)
           .to('.hero-photo', { scale: 1.06, duration: 1 }, 0)
+          .fromTo('.hero-focus', { scale: ARCH_ZOOM }, { scale: 1, duration: 0.42, ease: 'power2.inOut' }, 0)
           .to('.hero-shade', { opacity: 0.55, duration: 0.2 }, 0.32);
 
         gsap.utils.toArray<HTMLElement>('.breath-word').forEach((word, i, all) => {
@@ -158,18 +160,21 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ ready, triggerHaptic }
         <div ref={stageRef} className="absolute z-10 overflow-hidden" style={{ left: 0, top: 0, width: '100%', height: '100%' }}>
           <div className="hero-reveal absolute inset-0">
             <div className="hero-photo absolute inset-0">
-              <img
-                src="/images/binal-studio.webp"
-                alt="Binal Chavda seated in prayer pose in her sunlit, plant-filled studio"
-                fetchPriority="high"
-                className="hero-reveal-img w-full h-full object-cover object-[52%_55%]"
-              />
+              {/* She sits left of centre in the photo, so the arch zooms in on her; the zoom eases out as it opens. */}
+              <div className="hero-focus absolute inset-0" style={{ transform: `scale(${ARCH_ZOOM})`, transformOrigin: '0% 70%' }}>
+                <img
+                  src="/images/binal-namaste.webp"
+                  alt="Binal Chavda seated in prayer pose on a hillside in morning light"
+                  fetchPriority="high"
+                  className="hero-reveal-img w-full h-full object-cover object-[30%_45%]"
+                />
+              </div>
             </div>
             <div className="hero-shade absolute inset-0 bg-umber opacity-0" />
           </div>
           <div className="absolute inset-0 flex items-center justify-center" aria-hidden="true">
             {BREATH_WORDS.map((w) => (
-              <span key={w} className="breath-word absolute display italic text-cream text-[clamp(4rem,15vw,14rem)] opacity-0">{w}</span>
+              <span key={w} className="breath-word absolute lg:right-[7vw] display italic text-cream text-[clamp(4rem,15vw,14rem)] lg:text-[clamp(4rem,10vw,10rem)] opacity-0">{w}</span>
             ))}
           </div>
         </div>

@@ -11,25 +11,20 @@ interface GalleryItem {
   tag: string;
   shape: string;
   focus: string;
-  zoom?: number;
 }
 
 const galleryItems: GalleryItem[] = [
-  { src: '/images/binal-studio.webp', alt: 'Binal Chavda in prayer pose in her plant-filled studio', tag: 'Studio', shape: 'aspect-[4/5] arch', focus: '52% 55%' },
-  { src: '/images/binal-studio.webp', alt: 'Close view of hands joined in prayer', tag: 'Practice', shape: 'aspect-square rounded-3xl', focus: '47% 56%', zoom: 2.4 },
-  { src: '/images/binal-personal.webp', alt: 'Binal in a seated backbend on a cork mat', tag: 'Portrait', shape: 'aspect-[4/5] rounded-3xl', focus: '58% 52%' },
-  { src: '/images/binal-studio.webp', alt: 'Singing bowl and lit candles on a low wooden table', tag: 'Ritual', shape: 'aspect-square rounded-full', focus: '100% 90%', zoom: 2.6 },
-  { src: '/images/binal-online.webp', alt: 'Binal reaching skyward in an extended side-angle pose', tag: 'Online', shape: 'aspect-[4/5] arch', focus: '44% 45%' },
-  { src: '/images/binal-studio.webp', alt: 'Morning light through the arched studio window', tag: 'Light', shape: 'aspect-square rounded-3xl', focus: '8% 20%', zoom: 2.2 },
+  { src: '/images/binal-handstand.webp', alt: 'Binal holding a split-leg handstand in front of bamboo', tag: 'Inversion', shape: 'aspect-[4/5] arch', focus: '50% 78%' },
+  { src: '/images/binal-warrior.webp', alt: 'Binal in Warrior II on a mat beside a palm tree', tag: 'Strength', shape: 'aspect-square rounded-3xl', focus: '50% 52%' },
+  { src: '/images/binal-handstand-tuck.webp', alt: 'Binal balancing in a handstand with her legs folded', tag: 'Balance', shape: 'aspect-[4/5] rounded-3xl', focus: '50% 50%' },
+  { src: '/images/binal-meditation.webp', alt: 'Binal meditating cross-legged with her hands in gyan mudra', tag: 'Breath', shape: 'aspect-square rounded-full', focus: '50% 73%' },
+  { src: '/images/binal-reverse-warrior.webp', alt: 'Binal in Reverse Warrior, reaching one arm overhead', tag: 'Flow', shape: 'aspect-[4/5] arch', focus: '50% 55%' },
+  { src: '/images/binal-cobra.webp', alt: 'Binal in Cobra pose on a mat in the grass', tag: 'Backbend', shape: 'aspect-square rounded-3xl', focus: '50% 75%' },
 ];
 
 const COLUMNS = [[0, 3], [1, 2], [4, 5]];
 
-const photoStyle = (item: GalleryItem) => ({
-  objectPosition: item.focus,
-  transformOrigin: item.focus,
-  transform: item.zoom ? `scale(${item.zoom})` : undefined,
-});
+const photoStyle = (item: GalleryItem) => ({ objectPosition: item.focus });
 
 const Tile: React.FC<{ index: number; onOpen: (i: number) => void }> = ({ index, onOpen }) => {
   const item = galleryItems[index];
@@ -138,9 +133,7 @@ export const GallerySection: React.FC = () => {
               onClick={(e) => e.stopPropagation()}
               className="flex flex-col items-center gap-4"
             >
-              <div className="overflow-hidden rounded-3xl w-[min(70vw,76svh)] aspect-square">
-                <img src={active.src} alt={active.alt} className="w-full h-full object-cover" style={photoStyle(active)} />
-              </div>
+              <img src={active.src} alt={active.alt} className="block max-w-[78vw] max-h-[78svh] w-auto h-auto rounded-3xl" />
               <figcaption className="text-cream/90 text-sm text-center max-w-[70vw]">{active.alt}</figcaption>
             </motion.figure>
           </motion.div>

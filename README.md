@@ -17,19 +17,39 @@ An animated portfolio for Binal Chavda, an M.Y.A.Sc yoga teacher offering person
 
 <br />
 
-<img src="docs/screenshots/hero.jpg" alt="Hero section with the title Find Your Inner Balance beside an arched studio photo" width="100%" />
+<img src="docs/screenshots/hero.jpg" alt="Hero section with the title Find Your Inner Balance beside an arched photo of Binal in prayer pose" width="100%" />
 
 </div>
 
+## About this project
+
+This is a freelance client project: a portfolio website for yoga teacher Binal Chavda, designed and developed end to end by **[Amit Tiwari](https://github.com/AbbY2)**.
+
+| | |
+|---|---|
+| **Role** | Design, front-end development and animation |
+| **Client** | Binal Chavda, yoga teacher in Gandhinagar, India |
+| **Goal** | A calm, memorable site that shows her three ways of teaching and turns visitors into enquiries |
+| **Stack** | React 19, TypeScript, Vite, Tailwind CSS 4, GSAP, Motion, Lenis, React Three Fiber |
+
+**What I worked on**
+
+- **Art direction:** a warm day theme and a matching night theme, with a serif and sans type pairing and an arch motif that frames every photo
+- **Scroll storytelling:** pinned GSAP scenes, including an arch that opens to full screen, a sun that crosses a sunset sky, and program cards that stack
+- **3D pose explorer:** a jointed figure built with React Three Fiber that moves smoothly between five classical yoga poses
+- **Performance:** the 3D scene loads only when needed, which cut the first-load JavaScript from about 1.5 MB to 570 KB, and photos are served as WebP
+- **Accessibility:** reduced-motion support, keyboard-friendly popups and a photo viewer, and phone layouts for every section
+- **Working contact form:** sends through EmailJS, or falls back to the visitor's email app
+
 ## The idea
 
-The site is designed like one slow breath through a sunlit studio. Its colours come straight from the photos: plaster walls, warm oak, and Binal's sage, terracotta and plum practice wear. The arched studio window repeats as the shape that frames her photos.
+The site is designed like one slow breath in morning sunlight. Warm cream, sage, terracotta and plum set a calm, earthy tone around Binal's own practice photos, and a soft arch shape frames them throughout the page.
 
 ## A walk through the page
 
 | | |
 |---|---|
-| <img src="docs/screenshots/breath.jpg" alt="Full-screen studio photo with the word Inhale over it" /> | **Take a breath**<br />The arched photo opens to fill the screen as you scroll, and the page breathes with you: *Inhale. Exhale. Begin.* |
+| <img src="docs/screenshots/breath.jpg" alt="Full-screen photo of Binal on a hillside with the word Inhale beside her" /> | **Take a breath**<br />The arched photo opens to fill the screen as you scroll, and the page breathes with you: *Inhale. Exhale. Begin.* |
 | <img src="docs/screenshots/journey.jpg" alt="Journey timeline with a sun crossing a sunset sky above milestone cards" /> | **Follow the sun**<br />The sun crosses the sky from 2016 to 2026 while the milestone cards slide past and the sky shifts from dawn to dusk. |
 | <img src="docs/screenshots/programs.jpg" alt="Sage green card for the Private Alignment program" /> | **Choose a practice**<br />Three full-colour program cards stack as you scroll, and each opens a panel with the styles and credentials behind it. |
 | <img src="docs/screenshots/poses.jpg" alt="3D figure holding Extended Side Angle pose beside a list of poses" /> | **Explore the poses**<br />A 3D figure moves between five classical poses. Drag it with a mouse to look around. |
@@ -117,7 +137,7 @@ If you use EmailJS, add the same `VITE_` variables in your host's settings befor
 ## Project structure
 
 ```text
-public/images/         Photos used by the site
+public/images/         Binal's photos (binal-*.webp) and the link-preview image
 docs/screenshots/      Images used in this README
 src/
 ├── App.tsx            Page layout, theme, sound and the program panel
@@ -137,6 +157,15 @@ src/
 ## Built with
 
 [React](https://react.dev) · [TypeScript](https://www.typescriptlang.org) · [Vite](https://vite.dev) · [Tailwind CSS](https://tailwindcss.com) · [Motion](https://motion.dev) · [GSAP](https://gsap.com) · [Lenis](https://lenis.darkroom.engineering) · [React Three Fiber](https://r3f.docs.pmnd.rs) · [EmailJS](https://www.emailjs.com) · [Fraunces](https://fonts.google.com/specimen/Fraunces) and [DM Sans](https://fonts.google.com/specimen/DM+Sans)
+
+## Developer
+
+**Amit Tiwari** designed and developed this site.
+
+[![GitHub](https://img.shields.io/badge/GitHub-AbbY2-181717?style=flat-square&logo=github)](https://github.com/AbbY2)
+[![Portfolio](https://img.shields.io/badge/Portfolio-abby2.github.io-a24e2a?style=flat-square)](https://abby2.github.io/Portfolio/)
+
+<sub>Photos and written content belong to Binal Chavda.</sub>
 
 <div align="center">
 <br />

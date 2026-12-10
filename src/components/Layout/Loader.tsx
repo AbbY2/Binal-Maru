@@ -3,7 +3,7 @@ import { gsap } from 'gsap';
 import { Lotus } from '../ui/Lotus';
 import { lockScroll, unlockScroll } from '../../lib/scroll';
 
-const HERO_IMAGE = '/images/binal-studio.webp';
+const HERO_IMAGE = '/images/binal-namaste.webp';
 const MAX_WAIT_MS = 4000;
 
 /** Opening breath: the sun swells while real assets load, then the page lifts away. */
